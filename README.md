@@ -3,7 +3,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
-    <img src="assets/banner-dark.svg" width="100%" alt="Stefan Öberg, Java backend developer. Spring Boot, REST APIs, PostgreSQL, TypeScript. Building Angler Log." />
+    <img src="assets/banner-dark.svg" width="100%" alt="Oberg, Java backend developer. Spring Boot, REST APIs, PostgreSQL, TypeScript. Building Angler Log." />
   </picture>
 </a>
 
@@ -16,14 +16,14 @@
 ### `01` &nbsp;whoami
 
 ```java
-var stefan = Developer.builder()
+var oberg = Developer.builder()
         .role("Backend developer")
         .stack("Java", "Spring Boot", "PostgreSQL", "TypeScript")
         .focus("APIs that are secure, tested and honest about their data")
         .basedIn("Sweden")
         .build();
 
-stefan.currentlyBuilding();   // → Angler Log
+oberg.currentlyBuilding();    // → Angler Log
 ```
 
 ### `02` &nbsp;featured project
