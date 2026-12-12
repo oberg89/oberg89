@@ -1,62 +1,69 @@
-<!-- Developer portfolio: deliberately GitHub-native. Only Angler Log is featured. -->
-<div align="center">
-<h1>Stefan Öberg</h1>
-<p><strong>Java Developer</strong> · Backend &amp; API Development</p>
-<p><em>Building practical software. Focused on what matters.</em></p>
-<p><a href="https://github.com/oberg89/SportfiskeDagboken-showcase">Explore Angler Log ↗</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/stefan-%C3%B6berg-07b65686">LinkedIn ↗</a></p>
-</div>
+<!-- Developer portfolio. Only Angler Log is featured. All graphics are self-hosted SVGs in assets/ (light + dark). See PROFILE_MAINTENANCE.md. -->
+<a href="https://github.com/oberg89/SportfiskeDagboken-showcase">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+    <img src="assets/banner-dark.svg" width="100%" alt="Stefan Öberg, Java backend developer. Spring Boot, REST APIs, PostgreSQL, TypeScript. Building Angler Log." />
+  </picture>
+</a>
 
----
+<p align="center">
+  <a href="https://github.com/oberg89/SportfiskeDagboken-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-showcase-dark.svg" /><img src="assets/btn-showcase-light.svg" height="40" alt="Angler Log showcase" /></picture></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/stefan-%C3%B6berg-07b65686"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg" /><img src="assets/btn-linkedin-light.svg" height="40" alt="LinkedIn" /></picture></a>
+</p>
 
-### About
+### `01` &nbsp;whoami
 
-I'm a Java developer student building real applications, with a focus on **Spring Boot, APIs, databases and reliable backend systems**.
+```java
+var stefan = Developer.builder()
+        .role("Backend developer")
+        .stack("Java", "Spring Boot", "PostgreSQL", "TypeScript")
+        .focus("APIs that are secure, tested and honest about their data")
+        .basedIn("Sweden")
+        .build();
 
-### Tech stack
+stefan.currentlyBuilding();   // → Angler Log
+```
 
-<table width="100%">
-  <tr>
-    <td width="24%"><strong>Backend</strong></td>
-    <td>
-      <img src="assets/java.svg" height="34" alt="Java" />
-      <img src="assets/spring.svg" height="34" alt="Spring Boot" />
-      <img src="assets/rest.svg" height="34" alt="REST APIs" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Data</strong></td>
-    <td><img src="assets/postgres.svg" height="34" alt="PostgreSQL" /></td>
-  </tr>
-  <tr>
-    <td><strong>Apps</strong></td>
-    <td>
-      <img src="assets/ts.svg" height="34" alt="TypeScript" />
-      <img src="assets/js.svg" height="34" alt="JavaScript" />
-      <img src="assets/react.svg" height="34" alt="React Native" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Tools</strong></td>
-    <td>
-      <img src="assets/docker.svg" height="34" alt="Docker" />
-      <img src="assets/git.svg" height="34" alt="Git" />
-      <img src="assets/linux.svg" height="34" alt="Linux" />
-    </td>
-  </tr>
+### `02` &nbsp;featured project
+
+<a href="https://github.com/oberg89/SportfiskeDagboken-showcase">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/angler-log-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/angler-log-light.svg" />
+    <img src="assets/angler-log-dark.svg" width="100%" alt="Angler Log: a private, mobile-first fishing journal. Java 25, Spring Boot, Spring Security, PostgreSQL, Flyway, TypeScript, PWA. Offline-first, privacy by design, tested on every pull request." />
+  </picture>
+</a>
+
+### `03` &nbsp;stack
+
+<p>
+  <img src="assets/java.svg" height="30" alt="Java" />
+  <img src="assets/spring.svg" height="30" alt="Spring Boot" />
+  <img src="assets/security.svg" height="30" alt="Spring Security" />
+  <img src="assets/rest.svg" height="30" alt="REST APIs" />
+  <img src="assets/postgres.svg" height="30" alt="PostgreSQL" />
+  <img src="assets/flyway.svg" height="30" alt="Flyway" />
+  <img src="assets/ts.svg" height="30" alt="TypeScript" />
+  <img src="assets/js.svg" height="30" alt="JavaScript" />
+  <img src="assets/vite.svg" height="30" alt="Vite" />
+  <img src="assets/react.svg" height="30" alt="React Native" />
+  <img src="assets/docker.svg" height="30" alt="Docker" />
+  <img src="assets/git.svg" height="30" alt="Git" />
+  <img src="assets/linux.svg" height="30" alt="Linux" />
+</p>
+
+### `04` &nbsp;how I ship
+
+<table>
+  <tr><td>🧪 <strong>Tests before merge</strong></td><td>every change runs through automated tests in CI</td></tr>
+  <tr><td>🔍 <strong>Small, reviewed PRs</strong></td><td>each with a clear risk level and reason</td></tr>
+  <tr><td>🔐 <strong>Secure by default</strong></td><td>least access, nothing sensitive in logs</td></tr>
+  <tr><td>📊 <strong>Honest data</strong></td><td>missing stays missing; statistics are never sold as advice</td></tr>
 </table>
 
-### Featured project
-
-<table width="100%">
-  <tr>
-    <td>
-      <h3><a href="https://github.com/oberg89/SportfiskeDagboken-showcase">Angler Log ↗</a></h3>
-      <p><strong>Track. Learn. Catch more.</strong></p>
-      <p>A private fishing journal for logging sessions, understanding catches and improving over time.</p>
-      <p><code>Java</code> &nbsp; <code>Spring Boot</code> &nbsp; <code>PostgreSQL</code></p>
-      <p><a href="https://github.com/oberg89/SportfiskeDagboken-showcase"><strong>View public showcase →</strong></a></p>
-    </td>
-  </tr>
-</table>
-
-<p align="center"><sub>Build useful things. Keep learning.</sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+  <img src="assets/footer-light.svg" width="100%" alt="" />
+</picture>
